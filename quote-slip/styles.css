@@ -580,21 +580,61 @@ table.quote-table {
     padding: 20px 16px 18px;
   }
 
-  .quote-table {
-    table-layout: fixed;
-  }
-
-  .quote-table th:first-child,
-  .quote-table td:first-child {
-    width: 46%;
-    overflow-wrap: anywhere;
-  }
-
-  .quote-table th,
+  .quote-table,
+  .quote-table tbody,
+  .quote-table tr,
   .quote-table td {
-    font-size: 0.86rem;
-    padding-top: 8px;
-    padding-bottom: 8px;
+    display: block;
+    width: 100%;
+  }
+
+  .quote-table thead {
+    display: none;
+  }
+
+  .quote-table tr {
+    padding: 10px 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .quote-table td {
+    border-bottom: 0;
+    padding: 2px 0;
+    font-size: 0.95rem;
+  }
+
+  .quote-table td:first-child {
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+
+  .quote-table td.num {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    text-align: left;
+    white-space: normal;
+    padding-left: 0;
+  }
+
+  .quote-table td.num::before {
+    color: var(--muted);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .quote-table td.num:nth-child(2)::before {
+    content: "Qty";
+  }
+
+  .quote-table td.num:nth-child(3)::before {
+    content: "Rate";
+  }
+
+  .quote-table td.num:nth-child(4)::before {
+    content: "Amount";
   }
 }
 
@@ -631,5 +671,61 @@ table.quote-table {
 
   .quote-sheet {
     min-height: 0;
+  }
+
+  .quote-table {
+    display: table;
+    width: 100%;
+    table-layout: auto;
+  }
+
+  .quote-table thead {
+    display: table-header-group;
+  }
+
+  .quote-table tbody {
+    display: table-row-group;
+  }
+
+  .quote-table tr {
+    display: table-row;
+    padding: 0;
+    border-bottom: 0;
+  }
+
+  .quote-table th,
+  .quote-table td,
+  .quote-table td.num {
+    display: table-cell;
+    width: auto;
+    font-weight: 400;
+    margin: 0;
+    white-space: nowrap;
+    padding: 8px 10px 8px 0;
+  }
+
+  .quote-table th.num,
+  .quote-table td.num {
+    padding-left: 12px;
+    padding-right: 0;
+  }
+
+  .quote-table td:first-child,
+  .quote-table th:first-child {
+    white-space: normal;
+    font-weight: 400;
+  }
+
+  .quote-table th {
+    font-weight: 700;
+  }
+
+  .quote-table td.num,
+  .quote-table th.num {
+    text-align: right;
+  }
+
+  .quote-table td.num::before {
+    content: none !important;
   }
 }
