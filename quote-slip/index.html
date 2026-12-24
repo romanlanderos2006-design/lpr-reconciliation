@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quote Slip — professional quotes in the browser</title>
+  <meta name="description" content="Quote Slip is a $9 one-time browser tool for freelancers and local service businesses. Fill a quote, preview it, and print or save as PDF." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">Qs</span>
+        <span class="brand-name">Quote Slip</span>
+      </a>
+      <nav class="nav-links">
+        <a class="btn btn-ghost" href="app.html">Open the tool</a>
+        <a class="btn btn-copper" id="buy-button" href="https://example.com/REPLACE_WITH_PAYMENT_LINK">Buy — $9</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <p class="eyebrow">For freelancers and local services</p>
+        <h1>A clean quote, ready to print.</h1>
+        <p class="lede">
+          Quote Slip is a small browser tool. Type the job, watch a professional quote appear,
+          then print or save it as a PDF. No account. No monthly software bill.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="app.html">Try Quote Slip</a>
+          <a class="btn btn-copper" id="buy-button-hero" href="https://example.com/REPLACE_WITH_PAYMENT_LINK">Buy once for $9</a>
+        </div>
+        <p class="price-chip">One-time price: $9. Works offline after the page is open.</p>
+      </div>
+      <aside class="hero-card">
+        <h2>What you get</h2>
+        <p>Business name, client, job title, line items, tax, notes, and a valid-until date — plus a live preview that looks like a real quote slip.</p>
+        <p>Your draft stays in this browser if you refresh. Print hides the form so the client only sees the quote.</p>
+      </aside>
+    </section>
+
+    <section class="section">
+      <h2>What it does</h2>
+      <p>Quote Slip turns a short form into a printable quote. Totals update as you type. When the job is ready, use the browser print dialog to print or save a PDF.</p>
+      <div class="grid-3">
+        <article class="panel">
+          <h3>Fill the slip</h3>
+          <p>Add your business, the client, the job, and each line item with quantity and rate.</p>
+        </article>
+        <article class="panel">
+          <h3>See it live</h3>
+          <p>The preview updates immediately, including subtotal, tax, and the amount due.</p>
+        </article>
+        <article class="panel">
+          <h3>Print or save PDF</h3>
+          <p>Print CSS hides the form. The client gets the quote, not the editing screen.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Who it is for</h2>
+      <p>People who send a few quotes a week and do not want another subscription.</p>
+      <div class="grid-2">
+        <article class="panel">
+          <h3>Local service businesses</h3>
+          <p>Cleaners, handymen, landscapers, and other trades that price a job before they start.</p>
+        </article>
+        <article class="panel">
+          <h3>Independent freelancers</h3>
+          <p>Tutors, photographers, and solo operators who need a tidy quote without invoicing software.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel buy-box" id="buy">
+      <div>
+        <p class="eyebrow">Simple offer</p>
+        <h2>Quote Slip</h2>
+        <p>One payment. Keep the files. Use them on your own computer. This page does not create an account or store your quotes on a server.</p>
+        <p class="placeholder-note" id="payment-placeholder-note">
+          Placeholder checkout: the Buy button still points at
+          <code>https://example.com/REPLACE_WITH_PAYMENT_LINK</code>.
+          Paste a real Gumroad, Lemon Squeezy, or Stripe Payment Link before charging anyone.
+        </p>
+      </div>
+      <div>
+        <div class="price">$9 <span>one-time</span></div>
+        <p class="muted">No subscription.</p>
+        <a class="btn btn-copper" id="buy-button-card" href="https://example.com/REPLACE_WITH_PAYMENT_LINK">Buy Quote Slip</a>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      Quote Slip runs in the browser. Drafts stay in localStorage on this device.
+    </footer>
+  </div>
+  <script src="sales.js"></script>
+</body>
+</html>

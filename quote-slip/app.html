@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quote Slip — make a quote</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wrap app-shell">
+    <header class="site-header no-print">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">Qs</span>
+        <span class="brand-name">Quote Slip</span>
+      </a>
+      <nav class="nav-links">
+        <a class="btn btn-ghost" href="index.html">Sales page</a>
+        <button class="btn btn-primary" type="button" id="print-button">Print / Save PDF</button>
+      </nav>
+    </header>
+
+    <div class="app-toolbar no-print">
+      <p>Drafts save in this browser. Refresh keeps your work.</p>
+    </div>
+
+    <div class="workspace">
+      <form class="form-card panel no-print" id="quote-form" autocomplete="on">
+        <h1>New quote</h1>
+        <p class="muted">Fill the form. The preview on the right is what prints.</p>
+
+        <div class="form-grid">
+          <div class="field">
+            <label for="business-name">Business name</label>
+            <input id="business-name" name="businessName" type="text" placeholder="Northside Cleaning" />
+          </div>
+          <div class="field">
+            <label for="client-name">Client name</label>
+            <input id="client-name" name="clientName" type="text" placeholder="Alex Rivera" />
+          </div>
+          <div class="field full">
+            <label for="job-title">Job title</label>
+            <input id="job-title" name="jobTitle" type="text" placeholder="Move-out clean, 2 bed apartment" />
+          </div>
+          <div class="field">
+            <label for="tax-percent">Tax percent</label>
+            <input id="tax-percent" name="taxPercent" type="number" min="0" step="0.01" inputmode="decimal" placeholder="0" />
+          </div>
+          <div class="field">
+            <label for="valid-until">Valid until</label>
+            <input id="valid-until" name="validUntil" type="date" />
+          </div>
+          <div class="field full">
+            <label for="notes">Notes</label>
+            <textarea id="notes" name="notes" placeholder="50% deposit to book. Remainder due on completion."></textarea>
+          </div>
+        </div>
+
+        <div class="items-head" aria-hidden="true">
+          <span>Description</span>
+          <span>Qty</span>
+          <span>Rate</span>
+          <span></span>
+        </div>
+        <div id="line-items"></div>
+
+        <div class="form-actions">
+          <button class="btn btn-ghost btn-small" type="button" id="add-item">Add line item</button>
+          <button class="btn btn-ghost btn-small" type="button" id="clear-draft">Clear draft</button>
+        </div>
+        <p class="save-status" id="save-status">Draft is saved in this browser.</p>
+      </form>
+
+      <div class="preview-wrap">
+        <article class="quote-sheet" id="quote-preview" aria-live="polite"></article>
+      </div>
+    </div>
+  </div>
+
+  <template id="line-item-template">
+    <div class="item-row">
+      <input class="item-desc" type="text" placeholder="Service or material" aria-label="Line item description" />
+      <input class="item-qty" type="number" min="0" step="0.01" inputmode="decimal" placeholder="1" aria-label="Quantity" />
+      <input class="item-rate" type="number" min="0" step="0.01" inputmode="decimal" placeholder="0.00" aria-label="Rate" />
+      <button class="icon-btn remove-item" type="button" aria-label="Remove line item">×</button>
+    </div>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
