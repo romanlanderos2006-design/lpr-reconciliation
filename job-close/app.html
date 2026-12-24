@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Job Close — close a job</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wrap app-shell">
+    <header class="site-header no-print">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">Jc</span>
+        <span class="brand-name">Job Close</span>
+      </a>
+      <nav class="nav-links">
+        <a class="btn btn-ghost" href="index.html">Sales page</a>
+        <button class="btn btn-primary" type="button" id="print-button">Print / Save PDF</button>
+      </nav>
+    </header>
+
+    <div class="app-toolbar no-print">
+      <p>Drafts save in this browser. Refresh keeps your work.</p>
+    </div>
+
+    <div class="workspace">
+      <form class="form-card panel no-print" id="job-form" autocomplete="on">
+        <h1>Close a job</h1>
+        <p class="muted">Fill the form. The receipt on the right is what prints.</p>
+
+        <div class="form-grid">
+          <div class="field">
+            <label for="business-name">Business name</label>
+            <input id="business-name" name="businessName" type="text" placeholder="Northside Cleaning" />
+          </div>
+          <div class="field">
+            <label for="client-name">Client name</label>
+            <input id="client-name" name="clientName" type="text" placeholder="Alex Rivera" />
+          </div>
+          <div class="field full">
+            <label for="job-title">Job title</label>
+            <input id="job-title" name="jobTitle" type="text" placeholder="Move-out clean, 2 bed apartment" />
+          </div>
+          <div class="field">
+            <label for="amount-paid">Amount paid</label>
+            <input id="amount-paid" name="amountPaid" type="number" min="0" step="0.01" inputmode="decimal" placeholder="0.00" />
+          </div>
+          <div class="field">
+            <label for="payment-method">Payment method</label>
+            <select id="payment-method" name="paymentMethod">
+              <option value="">Select a method</option>
+              <option value="Cash">Cash</option>
+              <option value="Card">Card</option>
+              <option value="Bank transfer">Bank transfer</option>
+              <option value="Check">Check</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="job-date">Date</label>
+            <input id="job-date" name="date" type="date" />
+          </div>
+          <div class="field">
+            <label for="review-link">Review link <span class="optional">(optional)</span></label>
+            <input id="review-link" name="reviewLink" type="url" placeholder="https://g.page/r/your-review-link" />
+          </div>
+          <div class="field full">
+            <label for="notes">Notes <span class="optional">(optional)</span></label>
+            <textarea id="notes" name="notes" placeholder="Paid in full on completion. Thank you."></textarea>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button class="btn btn-ghost btn-small" type="button" id="clear-draft">Clear draft</button>
+        </div>
+        <p class="save-status" id="save-status">Draft is saved in this browser.</p>
+      </form>
+
+      <div class="preview-wrap">
+        <article class="receipt-sheet" id="receipt-preview" aria-live="polite"></article>
+
+        <section class="review-card panel no-print">
+          <h2>Review request</h2>
+          <p class="muted">Copy this note and send it to the client.</p>
+          <label class="sr-only" for="review-message">Review request message</label>
+          <textarea id="review-message" readonly></textarea>
+          <div class="form-actions">
+            <button class="btn btn-primary btn-small" type="button" id="copy-review">Copy message</button>
+          </div>
+          <p class="save-status" id="copy-status"></p>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

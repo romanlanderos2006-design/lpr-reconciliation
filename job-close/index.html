@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Job Close — receipts and review requests in the browser</title>
+  <meta name="description" content="Job Close is a $9 one-time browser tool for local service businesses. After a job, fill a short form, print a receipt, and copy a review-request note." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">Jc</span>
+        <span class="brand-name">Job Close</span>
+      </a>
+      <nav class="nav-links">
+        <a class="btn btn-ghost" href="app.html">Open the tool</a>
+        <a class="btn btn-copper" id="buy-button" href="https://example.com/REPLACE_WITH_PAYMENT_LINK">Buy — $9</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <p class="eyebrow">For local service businesses</p>
+        <h1>A receipt and a review ask, after the job.</h1>
+        <p class="lede">
+          Job Close is a small browser tool. After you finish a job, fill a short form,
+          print a clean receipt, and copy a review-request note. No account. No monthly software bill.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="app.html">Try Job Close</a>
+          <a class="btn btn-copper" id="buy-button-hero" href="https://example.com/REPLACE_WITH_PAYMENT_LINK">Buy once for $9</a>
+        </div>
+        <p class="price-chip">One-time price: $9. Works offline after the page is open.</p>
+      </div>
+      <aside class="hero-card">
+        <h2>What you get</h2>
+        <p>Business name, client, job title, amount paid, payment method, date, optional notes, and an optional review link — plus a live receipt preview.</p>
+        <p>Your draft stays in this browser if you refresh. Print hides the form so the client only sees the receipt.</p>
+      </aside>
+    </section>
+
+    <section class="section">
+      <h2>What it does</h2>
+      <p>Job Close turns a short after-job form into a printable receipt and a short message you can send to ask for a review.</p>
+      <div class="grid-3">
+        <article class="panel">
+          <h3>Fill the close-out</h3>
+          <p>Add your business, the client, the job, the amount paid, and how they paid.</p>
+        </article>
+        <article class="panel">
+          <h3>See the receipt live</h3>
+          <p>The preview updates as you type. Print or save a PDF when it looks right.</p>
+        </article>
+        <article class="panel">
+          <h3>Copy a review ask</h3>
+          <p>Get a short note with the client name, job title, and review link when you add one.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Who it is for</h2>
+      <p>People who finish jobs in person and want a tidy close-out without invoicing software.</p>
+      <div class="grid-2">
+        <article class="panel">
+          <h3>Local service businesses</h3>
+          <p>Cleaners, handymen, and other trades that get paid when the work is done.</p>
+        </article>
+        <article class="panel">
+          <h3>Independent operators</h3>
+          <p>Tutors, photographers, and solo operators who want a receipt and a review request without another subscription.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel buy-box" id="buy">
+      <div>
+        <p class="eyebrow">Simple offer</p>
+        <h2>Job Close</h2>
+        <p>One payment. Keep the files. Use them on your own computer. This page does not create an account or store your receipts on a server.</p>
+        <p class="placeholder-note" id="payment-placeholder-note">
+          Placeholder checkout: the Buy button still points at
+          <code>https://example.com/REPLACE_WITH_PAYMENT_LINK</code>.
+          Paste a real Gumroad, Lemon Squeezy, or Stripe Payment Link before charging anyone.
+        </p>
+      </div>
+      <div>
+        <div class="price">$9 <span>one-time</span></div>
+        <p class="muted">No subscription.</p>
+        <a class="btn btn-copper" id="buy-button-card" href="https://example.com/REPLACE_WITH_PAYMENT_LINK">Buy Job Close</a>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      Job Close runs in the browser. Drafts stay in localStorage on this device.
+    </footer>
+  </div>
+  <script src="sales.js"></script>
+</body>
+</html>
