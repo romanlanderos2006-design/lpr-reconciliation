@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lessonrail board</title>
+  <meta name="description" content="Today’s lesson rail for an independent music teacher." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-top">
+      <div>
+        <a class="brand" href="index.html">
+          <span class="brand-mark">Lr</span>
+          <span class="brand-name">Lessonrail</span>
+        </a>
+        <h1 id="studio-title">Studio board</h1>
+        <p class="studio-line" id="studio-line">Today’s rail, last notes, makeups, unpaid.</p>
+      </div>
+      <div class="nav-links">
+        <button class="btn btn-ghost" id="rename-studio" type="button">Studio name</button>
+        <button class="btn btn-ghost" id="load-sample" type="button">Load sample</button>
+        <a class="btn btn-brass" href="index.html#buy">Buy — $19</a>
+      </div>
+    </header>
+
+    <div class="tabs" role="tablist">
+      <button class="tab is-on" data-tab="today" type="button">Today’s rail</button>
+      <button class="tab" data-tab="roster" type="button">Roster</button>
+    </div>
+
+    <section id="view-today">
+      <div class="week-strip" id="week-strip"></div>
+      <div class="stats" id="stats"></div>
+      <div class="toolbar">
+        <button class="btn btn-primary btn-small" id="add-lesson" type="button">Add a lesson</button>
+      </div>
+      <div class="rail" id="lesson-rail"></div>
+    </section>
+
+    <section id="view-roster" class="hidden">
+      <div class="toolbar">
+        <input id="roster-search" type="search" placeholder="Search students" />
+        <button class="btn btn-primary btn-small" id="add-student" type="button">Add student</button>
+      </div>
+      <div class="rail" id="roster-list"></div>
+    </section>
+  </div>
+
+  <div class="drawer-backdrop" id="drawer-backdrop">
+    <div class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+      <h2 id="drawer-title">Lesson</h2>
+      <p class="studio-line" id="drawer-sub"></p>
+      <form class="form-grid" id="drawer-form"></form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
